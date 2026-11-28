@@ -1,0 +1,7 @@
+# Q27: Demonstrate int(), float() and str()
+a = int("25")
+b = float("12.5")
+c = str(100)
+print(a, type(a))
+print(b, type(b))
+print(c, type(c))
